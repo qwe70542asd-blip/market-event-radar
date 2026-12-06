@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "version": "v11.5.1",
+    "source_id": "moneydj",
+    "source_name": "MoneyDJ",
+    "updated_at": "2026-12-06T20:30:07+08:00",
+    "status": "fallback",
+    "fresh_count": 0,
+    "fetched_count": 0,
+    "recent_24h_count": 0,
+    "item_count": 1,
+    "used_archive_fallback": true,
+    "legacy_archive_removed": 0,
+    "recent_full_retention_days": 30,
+    "archive_start": "2026-01-01",
+    "archive_limit": 600,
+    "archive_policy": "newest-first; older than 30 days requires higher importance; before 2026-01-01 is deleted",
+    "sort_order": "published_at_desc",
+    "language_policy": "zh-Hant-only",
+    "encoding_policy": "utf8-big5-cp950-auto"
+  },
+  "health": {
+    "status": "warning",
+    "error": null,
+    "live_source_ok": false,
+    "fallback_ok": false,
+    "direct_parsed_items": 0,
+    "requested_urls": [
+      "https://m.moneydj.com/allNews.aspx"
+    ],
+    "parsed_items": 0,
+    "history_backfill": {
+      "enabled": false,
+      "queries": 0,
+      "items": 0
+    },
+    "image_policy": "current-and-history-merged; high-impact and recent missing images first; generic placeholders rejected"
+  },
+  "items": [
+    {
+      "id": "e076e785f0539bd7b5",
+      "source_id": "moneydj",
+      "source": "MoneyDJ",
+      "title": "Intel財報財測超優、稱CPU復甦+漲價 盤後飆-新聞內容-基金",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUVSZjV1VUJhb1Ztb1V5b1VtbUhsS1M4M3pITUdxZHgtMXhPWXd4MThqX1RGZzN0aDJvZE5IWG9aWTRSSzNUS25vMlJ6X1g0b2toQURsejhPMkpwVUd1OUdoRTcxY3hPc1JNZ2VfOTI4UlFmTG9PTHk5TXQ3aVlRZkdIM19uU3dFTnBoLXBjcWY?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVUVSZjV1VUJhb1Ztb1V5b1VtbUhsS1M4M3pITUdxZHgtMXhPWXd4MThqX1RGZzN0aDJvZE5IWG9aWTRSSzNUS25vMlJ6X1g0b2toQURsejhPMkpwVUd1OUdoRTcxY3hPc1JNZ2VfOTI4UlFmTG9PTHk5TXQ3aVlRZkdIM19uU3dFTnBoLXBjcWY?oc=5",
+      "url_valid": true,
+      "published_at": "2026-04-24T15:00:00+08:00",
+      "summary": "Intel財報財測超優、稱CPU復甦+漲價 盤後飆-新聞內容-基金 MoneyDJ",
+      "ai_summary": "Intel財報財測超優、稱CPU復甦+漲價 盤後飆-新聞內容-基金 MoneyDJ",
+      "language": "zh-Hant",
+      "companies": [],
+      "scope": "general",
+      "regional_risk": null,
+      "risk_signals": {
+        "asia_topic": false,
+        "stress": false,
+        "cross_border": false
+      },
+      "company_announcement": false,
+      "is_stock_news": false,
+      "is_major": false,
+      "ai_category": "企業財報",
+      "ai_topic": "earnings",
+      "topic": "earnings",
+      "impact": "medium",
+      "market_direction": "中性",
+      "affected_markets": [
+        "整體市場"
+      ],
+      "confidence": "中",
+      "importance_score": 43,
+      "symbols": [],
+      "verification_status": "reference",
+      "why_it_matters": "此資訊主要影響整體市場，仍需配合正式數據與市場預期判斷。",
+      "discovery_source": "google-news-history",
+      "discovery_channel": "MoneyDJ",
+      "publisher": "MoneyDJ",
+      "history_month": "2026-04",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_candidates": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      ],
+      "image_status": "remote-candidates",
+      "fallback_image_slug": "technology"
+    }
+  ]
+}
