@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "version": "v11.5.1",
+    "source_id": "wealth",
+    "source_name": "財富自由",
+    "updated_at": "2026-12-12T19:24:38+08:00",
+    "status": "fallback",
+    "fresh_count": 0,
+    "fetched_count": 0,
+    "recent_24h_count": 0,
+    "item_count": 3,
+    "used_archive_fallback": true,
+    "legacy_archive_removed": 0,
+    "recent_full_retention_days": 30,
+    "archive_start": "2026-01-01",
+    "archive_limit": 600,
+    "archive_policy": "newest-first; older than 30 days requires higher importance; before 2026-01-01 is deleted",
+    "sort_order": "published_at_desc",
+    "language_policy": "zh-Hant-only",
+    "encoding_policy": "utf8-big5-cp950-auto"
+  },
+  "health": {
+    "status": "warning",
+    "error": null,
+    "live_source_ok": false,
+    "fallback_ok": false,
+    "direct_parsed_items": 0,
+    "requested_urls": [
+      "https://stock.ltn.com.tw/"
+    ],
+    "parsed_items": 0,
+    "history_backfill": {
+      "enabled": false,
+      "queries": 0,
+      "items": 0
+    },
+    "image_policy": "current-and-history-merged; high-impact and recent missing images first; generic placeholders rejected"
+  },
+  "items": [
+    {
+      "id": "010cfff4d67966905b",
+      "source_id": "wealth",
+      "source": "財富自由",
+      "title": "歐股多收跌 投資人聚焦聯準會主席演說 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kdGpTelVnbEQ3bEh3dmVGSGMtV3NybEdydUJZV1dfWE8zT1JkeXlwMXU1MS1INWY1OG96VlFYY0NVZzl6d2hjZ0pVV2hUZUxwVEp2Q2kzTWI?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kdGpTelVnbEQ3bEh3dmVGSGMtV3NybEdydUJZV1dfWE8zT1JkeXlwMXU1MS1INWY1OG96VlFYY0NVZzl6d2hjZ0pVV2hUZUxwVEp2Q2kzTWI?oc=5",
+      "url_valid": true,
+      "published_at": "2026-08-28T01:22:32+08:00",
+      "summary": "歐股多收跌 投資人聚焦聯準會主席演說 自由時報",
+      "ai_summary": "歐股多收跌 投資人聚焦聯準會主席演說 自由時報",
+      "language": "zh-Hant",
+      "companies": [],
+      "scope": "market",
+      "regional_risk": null,
+      "risk_signals": {
+        "asia_topic": false,
+        "stress": false,
+        "cross_border": false
+      },
+      "company_announcement": false,
+      "is_stock_news": false,
+      "is_major": true,
+      "ai_category": "央行與利率",
+      "ai_topic": "macro",
+      "topic": "macro",
+      "impact": "high",
+      "market_direction": "中性",
+      "affected_markets": [
+        "美股"
+      ],
+      "confidence": "中",
+      "importance_score": 54,
+      "symbols": [],
+      "verification_status": "reference",
+      "why_it_matters": "此資訊可能影響美股的風險偏好、產業展望、估值或資金流向。",
+      "discovery_source": "google-news-history",
+      "discovery_channel": "財富自由",
+      "publisher": "自由時報",
+      "history_month": "2026-08",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_candidates": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      ],
+      "image_status": "remote-candidates",
+      "fallback_image_slug": "rates"
+    },
+    {
+      "id": "598a06b311b9cca814",
+      "source_id": "wealth",
+      "source": "財富自由",
+      "title": "國泰林啟超：台股一年內挑戰5萬點 今年GDP有望破10％ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XSDg5Wk9Rb1hYemxXbFlyWklOOW5IUXFZb0VCbmE5UnNiZXpnZndKZVlRWE1XenBQMEU5bDRpbDJMR3dvdGVxcktRWERSbDh1TTVCYVJaRFQ?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XSDg5Wk9Rb1hYemxXbFlyWklOOW5IUXFZb0VCbmE5UnNiZXpnZndKZVlRWE1XenBQMEU5bDRpbDJMR3dvdGVxcktRWERSbDh1TTVCYVJaRFQ?oc=5",
+      "url_valid": true,
+      "published_at": "2026-06-16T19:14:39+08:00",
+      "summary": "國泰林啟超：台股一年內挑戰5萬點 今年GDP有望破10％ 自由時報",
+      "ai_summary": "國泰林啟超：台股一年內挑戰5萬點 今年GDP有望破10％ 自由時報",
+      "language": "zh-Hant",
+      "companies": [],
+      "scope": "market",
+      "regional_risk": null,
+      "risk_signals": {
+        "asia_topic": false,
+        "stress": false,
+        "cross_border": true
+      },
+      "company_announcement": false,
+      "is_stock_news": false,
+      "is_major": true,
+      "ai_category": "總體經濟",
+      "ai_topic": "macro",
+      "topic": "macro",
+      "impact": "high",
+      "market_direction": "中性",
+      "affected_markets": [
+        "台股"
+      ],
+      "confidence": "中",
+      "importance_score": 54,
+      "symbols": [],
+      "verification_status": "reference",
+      "why_it_matters": "此資訊可能影響台股的風險偏好、產業展望、估值或資金流向。",
+      "discovery_source": "google-news-history",
+      "discovery_channel": "財富自由",
+      "publisher": "自由時報",
+      "history_month": "2026-06",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_candidates": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      ],
+      "image_status": "remote-candidates",
+      "fallback_image_slug": "macro"
+    },
+    {
+      "id": "27cfc7bb6292862d17",
+      "source_id": "wealth",
+      "source": "財富自由",
+      "title": "〈財經週報-台股熱點〉美調降關稅助攻 汽車零組件族群週線拉長紅 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YcmZWLTR6Tl8tLVFZSGJFeXFrTGtUZ2twbkhlYXhRVFFoNUJhbFY0SGdpN0U1ZXB6amRCbGdFS1cxQzJKa2otb0xtQS1QSnB0N05yaXBjbzg?oc=5",
+      "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YcmZWLTR6Tl8tLVFZSGJFeXFrTGtUZ2twbkhlYXhRVFFoNUJhbFY0SGdpN0U1ZXB6amRCbGdFS1cxQzJKa2otb0xtQS1QSnB0N05yaXBjbzg?oc=5",
+      "url_valid": true,
+      "published_at": "2026-05-31T15:00:00+08:00",
+      "summary": "〈財經週報-台股熱點〉美調降關稅助攻 汽車零組件族群週線拉長紅 自由時報",
+      "ai_summary": "〈財經週報-台股熱點〉美調降關稅助攻 汽車零組件族群週線拉長紅 自由時報",
+      "language": "zh-Hant",
+      "companies": [],
+      "scope": "market",
+      "regional_risk": null,
+      "risk_signals": {
+        "asia_topic": false,
+        "stress": false,
+        "cross_border": true
+      },
+      "company_announcement": false,
+      "is_stock_news": false,
+      "is_major": true,
+      "ai_category": "政策與法規",
+      "ai_topic": "policy",
+      "topic": "policy",
+      "impact": "high",
+      "market_direction": "偏空",
+      "affected_markets": [
+        "台股"
+      ],
+      "confidence": "中",
+      "importance_score": 54,
+      "symbols": [],
+      "verification_status": "reference",
+      "why_it_matters": "此資訊可能影響台股的風險偏好、產業展望、估值或資金流向。",
+      "discovery_source": "google-news-history",
+      "discovery_channel": "財富自由",
+      "publisher": "自由時報",
+      "history_month": "2026-05",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_candidates": [
+        "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      ],
+      "image_status": "remote-candidates",
+      "fallback_image_slug": "policy"
+    }
+  ]
+}
