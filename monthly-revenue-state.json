@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "version": "v11.5.1",
+    "month_cursor": 4,
+    "updated_at": "2027-01-02T15:39:48+08:00",
+    "last_batch_months": [
+      "2022-07",
+      "2022-06",
+      "2022-05",
+      "2022-04",
+      "2022-03",
+      "2022-02",
+      "2022-01",
+      "2021-12",
+      "2026-11",
+      "2026-10",
+      "2026-09",
+      "2026-08"
+    ],
+    "last_batch_requested": 24,
+    "last_batch_success": 24,
+    "last_batch_failures": [],
+    "retry_pairs": []
+  }
+}
